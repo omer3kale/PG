@@ -1,3 +1,20 @@
-.DS_Store
-.gradle/
+# Build outputs
+bin/
 build/
+*.o
+*.exe
+*.class
+
+# Compiled game binaries from GIP-INF8
+GIP-INF1/GIP-INF8/GIP-INF-P08-1/webseite
+GIP-INF1/GIP-INF8/GIP-INF-P08-2/regnen
+GIP-INF1/GIP-INF-7/praktikum7
+
+# Generated HTML (will be produced by running the program)
+GIP-INF1/GIP-INF8/GIP-INF-P08-1/webseite.html
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/settings.json
