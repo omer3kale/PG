@@ -1,0 +1,16 @@
+// Datei: suchen_rekursiv.h
+//
+// Deklaration der rekursiven Suchfunktion.
+// Die Default-Argumente ermoeglichen den Aufruf nur mit text und zkette.
+
+#pragma once
+
+#include <string>
+
+int zeichenkette_suchen_rekursiv(
+    std::string text,
+    std::string zkette,
+    size_t text_pos = 0,
+    size_t text_such_pos = 0,
+    size_t zkette_such_pos = 0
+);
