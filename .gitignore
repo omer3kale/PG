@@ -1,17 +1,19 @@
 .DS_Store
 .gradle/
 build/
-
-# Build outputs
 bin/
 *.o
 *.exe
 *.class
 
-# Compiled game binaries from GIP-INF8 / GIP-INF7
-GIP-INF1/GIP-INF7/praktikum7
+# GIP-INF8/P08 binaries
 GIP-INF1/GIP-INF8/GIP-INF-P08-1/webseite
 GIP-INF1/GIP-INF8/GIP-INF-P08-2/regnen
+GIP-INF1/GIP-INF7/praktikum7
 
-# Generated HTML (will be produced by running the program)
+# P08 generated output
 GIP-INF1/GIP-INF8/GIP-INF-P08-1/webseite.html
+
+# INF-09 binaries
+GIP-INF1/GIP-INF9/**/liste_test
+GIP-INF1/GIP-INF9/**/pong
